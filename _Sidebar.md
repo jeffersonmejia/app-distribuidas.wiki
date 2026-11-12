@@ -1,11 +1,10 @@
-## ERP + CRM multitenant
+## Índice
 
-- [Inicio](Home)
-- [Requisitos iniciales](Requisitos-iniciales)
-- [Arquitectura y decisiones](Arquitectura-y-decisiones)
-- [Módulos y responsabilidades](Modulos-y-responsabilidades)
-- [Entorno local](Entorno-local)
-- [API y Swagger](API-y-Swagger)
-- [Seguridad y multitenancy](Seguridad-y-multitenancy)
-- [Flujo de trabajo y calidad](Flujo-de-trabajo-y-calidad)
-- [Gestión del proyecto](Gestion-del-proyecto)
+1. [Requisitos y alcance](Home#1-requisitos-y-alcance)
+2. [Arquitectura](Home#2-arquitectura)
+3. [Módulos](Home#3-módulos)
+4. [Multitenancy y seguridad](Home#4-multitenancy-y-seguridad)
+5. [Entorno local](Home#5-entorno-local)
+6. [API](Home#6-api)
+7. [Flujo y calidad](Home#7-flujo-y-calidad)
+8. [Gestión del proyecto](Home#8-gestión-del-proyecto)
