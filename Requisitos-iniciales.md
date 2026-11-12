@@ -1,7 +1,5 @@
 # Requisitos iniciales
 
-Fuente: [`requerimientos_iniciales.md`](https://github.com/jeffersonmejia/app-distribuidas/blob/main/requerimientos_iniciales.md), el prompt de arranque del proyecto.
-
 ## Objetivo original
 
 Preparar la estructura base de un ERP + CRM multitenant para seis desarrolladores. El alcance inicial prohibía implementar lógica de negocio y código de aplicación; permitía preparar la estructura y configuraciones funcionales de Docker, PostgreSQL, SonarQube, commitlint y GitHub Actions.
